@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Search, X, SlidersHorizontal } from 'lucide-svelte'
+  import { Search, X, SlidersHorizontal } from '@lucide/svelte'
 
   interface Props {
     search?: string

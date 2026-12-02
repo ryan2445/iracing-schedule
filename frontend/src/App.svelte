@@ -6,7 +6,7 @@
     Gauge,
     Clock,
     SlidersHorizontal
-  } from 'lucide-svelte'
+  } from '@lucide/svelte'
   import Filters from './lib/Filters.svelte'
   import SessionCard from './lib/SessionCard.svelte'
   import { generateNextSessionForEverySeries, getCategories } from './lib/scheduleEngine'

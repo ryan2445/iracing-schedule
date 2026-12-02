@@ -9,7 +9,7 @@
     Award,
     Users,
     Calendar
-  } from 'lucide-svelte'
+  } from '@lucide/svelte'
   import type { Session, Week } from './scheduleEngine'
 
   let { session }: { session: Session } = $props()
